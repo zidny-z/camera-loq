@@ -1,0 +1,1 @@
+How to reverse engineering camera app in my Lenovo LOQ 15IAX9 (intel i5-13450hx, rtx 3050 6gb). Im tired to reinstalling windows, updating bios, updating windows, updating camera driver for 21 times. But my camera still bug, often crash and not detected. What should i do? What i have to provide for you so you can check and reverse engineering it?
